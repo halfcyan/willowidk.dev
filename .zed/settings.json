@@ -1,0 +1,9 @@
+// prettier-plugin-svelte can't do range formatting, it leaves its
+// ✂prettier:content✂ placeholders in the file instead
+{
+  "languages": {
+    "Svelte": {
+      "format_on_save": "on"
+    }
+  }
+}

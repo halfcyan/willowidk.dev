@@ -28,15 +28,13 @@
   <p class="refs">
     I work with <a href="https://fyralabs.com" target="_blank">Fyra Labs</a>, a
     small open-source team working on
-    <a href="https://ultramarine-linux.org" target="_blank">
-      Ultramarine Linux
-    </a>,
+    <a href="https://ultramarine-linux.org" target="_blank"> Ultramarine</a>,
     <a href="https://terrapkg.com" target="_blank">Terra</a>, and
     <a href="https://fyrastack.com" target="_blank">Fyra Stack</a>. Ultramarine
-    Linux makes it easy to use Fedora Linux to Do Your Thing. Terra provides
-    over 2,000 packages that Fedora doesn't, updated automatically. Fyra Stack
-    is a new cloud hosting provider, focused on open-source, honest pricing, and
-    doing cool shit.
+    makes it easy to use Fedora Linux to do your thing. Terra provides over
+    2,000 packages that Fedora doesn't. Fyra Stack is a new cloud hosting
+    provider, focused on open source, honest pricing, and generally doing cool
+    shit.
   </p>
   <p class="refs">
     I work on packaging for Terra and as a software engineer for Fyra Stack. I
